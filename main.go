@@ -41,6 +41,9 @@ func main() {
 	cmd.register("register", handlerRegister)
 	cmd.register("reset", handlerReset)
 	cmd.register("users", handlerUsers)
+	cmd.register("agg", handlerAgg)
+	cmd.register("addfeed", handlerAddFeed)
+	cmd.register("feeds", handlerFeeds)
 
 	if len(os.Args) < 2 {
 		log.Fatal("Usage: cli <commands> [args...]")
